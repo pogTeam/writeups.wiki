@@ -45,10 +45,10 @@
 * [Featherduster](https://github.com/nccgroup/featherduster)
 ..* featherDuster is a tool written by Daniel "unicornfurnace" Crowley of NCC Group for breaking crypto which tries to make the process of identifying and exploiting weak cryptosystems as easy as possible.
 
-*[Pwntools](https://github.com/Gallopsled/pwntools)
+* [Pwntools](https://github.com/Gallopsled/pwntools)
 ..* pwntools is a CTF framework and exploit development library. Written in Python, it is designed for rapid prototyping and development, and intended to make exploit writing as simple as possible.
 
-*[Requests](http://docs.python-requests.org/en/master/)
+* [Requests](http://docs.python-requests.org/en/master/)
 ..* Requests is the only Non-GMO HTTP library for Python, safe for human consumption.
 
 # Tutoriais, artigos e tudo mais
