@@ -12,6 +12,14 @@
 * #opentoall
 * #vulnhub
 
+## Telegram
+
+* https://telegram.me/pogTeamPublico 
+* @TheHackersNews
+* @pr1v8
+* @ctfh4k
+* @Area21HC
+
 ## Prática (genéricos)
 
 * https://www.pwnerrank.com/
@@ -20,6 +28,7 @@
 * https://lab.pentestit.ru/
 * http://overthewire.org/wargames/
 * https://github.com/ctfs/write-ups-2016
+* https://ringzer0team.com/
 
 ### Livros
 * The Shellcoder's Handbook
