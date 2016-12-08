@@ -14,7 +14,7 @@
 
 ## Telegram
 
-* https://telegram.me/pogTeamPublico 
+* @pogTeamPublico
 * @TheHackersNews
 * @pr1v8
 * @ctfh4k
